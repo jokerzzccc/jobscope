@@ -9,8 +9,11 @@
 | 路径/内容 | 说明 |
 | --- | --- |
 | `src/job_scope/` | 产品源代码（含本地规划器、可选 LLM 增强接口、分析、看板、官方适配器） |
-| `scripts/` | 安装、启动、验证、公开文件检查、平台采集/补全脚本（已移除个人绝对路径） |
-| `tests/` | 72 项自动化测试与公开 fixture（不含真实登录态） |
+| `skills/jobscope/SKILL.md` | 可移植 Agent Skill（AI 客户端调用说明与口径边界） |
+| `packages/dsh-jobscope-mcp/` | DSH MCP bundle 模板（安装前须用脚本渲染本机路径；模板不含个人路径） |
+| `integrations/` | Codex / 通用 `mcpServers` 配置模板（占位路径） |
+| `scripts/`（除 `scripts/local/`） | 安装、启动、验证、公开文件检查、配置生成、bundle 渲染、旧版采集/补全参考脚本（已移除个人绝对路径） |
+| `tests/` | 80 项自动化测试与公开 fixture（不含真实登录态） |
 | `docs/product/`、`docs/engineering/`、`docs/open-source/`、`docs/execution/README.md`/`TEMPLATE.md` | 公开产品/技术规范、模板与发布边界 |
 | `docs/assets/` | 用合成示例数据生成的公开截图（不显示真实账号、真实公司样本） |
 | `data/samples/aijob_export_sample.json` | 28 条合成演示岗位（`mock-*`、`example.invalid`），用于上手与测试 |
@@ -33,6 +36,7 @@
 | `docs/product/history/`、`docs/engineering/history/`、`docs/archive/` | 旧版文档与带真实样本数字的历史验收稿 |
 | `tech/`（`research/`、`screenshots/`、`plans/`） | 平台探测原始页面、OSS 第三方仓库副本、真实数据截图、外部项目源码/文档 |
 | `scripts/local/` | 本机真实多平台汇总导出脚本（含真实项目 ID、企业观察与运行数据） |
+| `scripts/local/dsh-jobscope-mcp/` | 由模板渲染出的本机 DSH bundle（含本机绝对路径；不要提交） |
 | `.venv/`、`node_modules/`、`.tmp-*/`、`logs/`、`__pycache__/` | 本机环境、缓存、临时页面/截图，体积大且可能含环境信息 |
 | `.env`、`*.cookies`、`*.token`、`*.key`、`*.pem` | 任何密钥/令牌/私钥；真实凭据泄露需立即轮换 |
 

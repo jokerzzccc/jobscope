@@ -19,6 +19,7 @@
 - [ ] 检查文件体积与大二进制：`git ls-files -s | ...` 或 `git count-objects -vH`，确认没有 350MB 的 profile、数据库、.venv、下载产物；
 - [ ] 检查截图：`docs/assets/` 中每张图都由**合成示例数据**生成，不含浏览器标签页/账号/真实岗位列表；
 - [ ] 检查测试/文档链接：`python scripts/check_public_files.py` 不检查链接；可运行文档链接检查（如有）或人工打开 `README.md` 里所有链接。
+- [ ] 确认 `scripts/local/`（含本机 DSH bundle 与真实导出脚本）未被提交；只提交 `packages/dsh-jobscope-mcp/` 的模板。
 
 ## C. 功能验证
 
@@ -65,4 +66,3 @@ git push -u origin main
 - 真实数据只留本地；公开仓库只含合成示例与示例配置；
 - 首次运行可用 UI「先看示例数据」或导入 `data/samples/aijob_export_sample.json`；
 - 平台采集需要你本人登录并遵守各平台规则；不要把这套脚本用于批量转售数据、绕过风控或骚扰。
-

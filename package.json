@@ -1,6 +1,6 @@
 {
   "name": "jobscope-radar",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "JobScope optional Node helpers for authorized LinkedIn collection and JD enrichment",
   "license": "MIT",
@@ -12,4 +12,3 @@
     "playwright-core": "^1.50.0"
   }
 }
-

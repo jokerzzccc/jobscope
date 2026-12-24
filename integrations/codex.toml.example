@@ -1,0 +1,12 @@
+# Codex CLI / IDE: 把 <...> 替换为你本机的绝对路径后，合并到 ~/.codex/config.toml
+# 更推荐：python scripts/mcp_client_config.py --format codex
+[mcp_servers.jobscope]
+command = "<ABSOLUTE_PATH_TO_JOB_RADAR>/.venv/Scripts/python.exe"
+args = ["-m", "job_scope.mcp_server"]
+startup_timeout_sec = 30
+
+[mcp_servers.jobscope.env]
+PYTHONPATH = "<ABSOLUTE_PATH_TO_JOB_RADAR>/src"
+PYTHONIOENCODING = "utf-8"
+PYTHONUTF8 = "1"
+

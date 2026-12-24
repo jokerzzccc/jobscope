@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "JobScope · AI job research",
+    "description": "Local MCP tools for job-search planning, importing job JSON, analyzing role/salary/company samples and exporting reports. v1 is planning + import/analysis only: it does not scrape job boards, does not collect browser data, and sends no local data anywhere. It reads local JobScope data you import and writes reports to your local output folder."
+  }
+}
+

@@ -35,7 +35,7 @@ PYTHONPATH=src python -m unittest discover -s tests -v
 ## 提交前必须通过的检查
 
 ```powershell
-# 1) 自动化测试（当前 72 项；新增功能请补测试）
+# 1) 自动化测试（当前 80 项；新增功能请补测试）
 powershell -ExecutionPolicy Bypass -File scripts\verify.ps1
 
 # 2) 公开文件/敏感信息检查（必须 0 findings）
@@ -80,4 +80,3 @@ git diff --cached --stat
 ## 行为准则
 
 参与本项目即表示同意遵守 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。对安全问题请走私密渠道，见 [SECURITY.md](SECURITY.md)。
-

@@ -1,0 +1,20 @@
+# 本文件是模板；请不要直接安装模板目录。
+# 在仓库根目录运行：python scripts/build_dsh_bundle.py
+# 生成的本地 bundle 位于 scripts/local/dsh-jobscope-mcp（已 gitignore），再把该目录安装到 DSH。
+- insert:
+    - id: jobscope-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: jobscope
+        transport: stdio
+        command: '{{PYTHON_EXE}}'
+        args: ['-m', 'job_scope.mcp_server']
+        cwd: '{{REPO_ROOT}}'
+        env:
+          PYTHONPATH: '{{REPO_ROOT}}/src'
+          PYTHONIOENCODING: 'utf-8'
+          PYTHONUTF8: '1'
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 60000
+        failOnStartupError: true
+

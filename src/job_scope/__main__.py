@@ -108,6 +108,11 @@ def cmd_serve(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_mcp(args: argparse.Namespace) -> int:
+    from .mcp_server import serve_stdio
+    return serve_stdio(data_dir=args.data_dir, output_dir=args.output_dir)
+
+
 def cmd_keywords(args: argparse.Namespace) -> int:
     raw = " ".join(args.keyword).strip()
     try:
@@ -205,6 +210,11 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("query", nargs="+", help="自然语言需求，例如：帮我在成都找20K以上的AI全栈岗位，外企优先")
     p.add_argument("--json", action="store_true", help="输出 JSON")
     p.set_defaults(func=cmd_plan)
+
+    p = sub.add_parser("mcp", help="作为 MCP stdio Server 运行，供 Codex / DSH / Claude Code 等 AI 客户端调用")
+    p.add_argument("--data-dir", default=None, help="覆盖本机数据目录（也可用 JOB_SCOPE_DATA_DIR）")
+    p.add_argument("--output-dir", default=None, help="覆盖本机输出目录（也可用 JOB_SCOPE_OUTPUT_DIR）")
+    p.set_defaults(func=cmd_mcp)
     return parser
 
 

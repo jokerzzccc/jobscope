@@ -7,7 +7,7 @@ from pathlib import Path
 
 APP_NAME = "岗位调研台"
 APP_EN_NAME = "JobScope"
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
@@ -38,4 +38,3 @@ def ensure_dirs(paths: Paths | None = None) -> Paths:
     for d in (p.data_dir, p.output_dir, p.reports_dir, p.tables_dir):
         d.mkdir(parents=True, exist_ok=True)
     return p
-

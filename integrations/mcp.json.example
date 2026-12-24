@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "jobscope": {
+      "command": "<ABSOLUTE_PATH_TO_JOB_RADAR>/.venv/Scripts/python.exe",
+      "args": ["-m", "job_scope.mcp_server"],
+      "env": {
+        "PYTHONPATH": "<ABSOLUTE_PATH_TO_JOB_RADAR>/src",
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}
+

@@ -27,6 +27,7 @@ docs/
 │   ├── 04-采集与补全实现.md
 │   ├── 05-看板接口与运行.md
 │   ├── 06-测试质量与安全合规.md
+│   └── 07-MCP服务与AI客户端接入.md
 ├── execution/               执行记录的公开规范与模板
 │   ├── README.md
 │   ├── TEMPLATE.md
@@ -41,6 +42,7 @@ docs/
 
 - 使用命令、启动、安装与常见问题：[根 README](../README.md)
 - 合成演示数据：`data/samples/aijob_export_sample.json`
+- 产品入口（AI 客户端侧）：`src/job_scope/mcp_server.py`、`skills/jobscope/SKILL.md`、`packages/dsh-jobscope-mcp/`、`integrations/`
 - 本地真实数据与运行产物：在你自己的 `data/` 与 `output/` 下（通常不提交；边界见 [open-source](open-source/README.md)）
 - 入门截图：`docs/assets/`（由合成示例数据生成）
 

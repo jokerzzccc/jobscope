@@ -1,70 +1,106 @@
-# JobScope · AI Job Research Copilot
+# JobScope · AI job research tools for MCP clients
 
-**Local-first AI assistant for job-market research.** Describe the role you want in natural language (Chinese, English or mixed) — for example, *"Find AI full-stack roles in Chengdu paying 20K+, prefer foreign companies or official career sites"* — and JobScope turns it into keywords, platform-specific search queries, and a structured research workflow.
+**JobScope is a local MCP Server (stdio) plus a portable Agent Skill** for AI clients such as Codex (CLI/IDE), DeepSeek Harness (DSH), Claude Code and Cursor. It is designed to be called from inside an AI client — not as a standalone dashboard-first app.
 
-JobScope is **not** a job board, mass-apply bot, or recruiter CRM. It plans searches, then analyzes job samples you are authorized to collect/import into job profiles, company profiles, local dashboards and exportable reports.
+Describe what you want in natural language, in Chinese, English or mixed:
 
-> The screenshot above is generated from the repository's **synthetic sample data**. No real collected jobs, browser sessions, databases or reports are shipped in this repository.
+> Find AI full-stack roles in Chengdu paying 20K+, prefer foreign companies or official career sites
 
-## Highlights
+JobScope identifies the city, salary floor and preferences; segments keywords; proposes **Chinese queries for BOSS / Liepin / Maimai** and **English queries for LinkedIn**; imports job JSON you provide; then builds job/company profiles and exports reports. When you want to see it visually, the AI can call `start_web_dashboard` to launch or reuse a local dashboard.
 
-- **AI Research Assistant** — natural-language intent → keyword segmentation → Chinese queries for BOSS/Liepin/Maimai and English queries for LinkedIn, plus salary/city/preference parsing and next-step plan.
-- **Bilingual keyword planner** — Java, backend, full stack, AI full stack/application, AI Agent/LLM applications, algorithms/ML/CV, data, frontend, QA/testing, DevOps/SRE, embedded, product, general software; Chinese ↔ English aliases and query suggestions; unknown terms fall back to the original keyword transparently.
-- **Optional LLM enhancement** — works fully offline by default. Configure an OpenAI-compatible endpoint via environment variables (`JOB_SCOPE_LLM_BASE_URL`, `JOB_SCOPE_LLM_MODEL`, `JOB_SCOPE_LLM_API_KEY`) to enrich planning; only your prompt is sent, never local data/cookies/resumes.
-- **Local dashboard** — overview, AI assistant, jobs explorer, company analysis (ownership/official careers/reviews when data is available), official career verification.
-- **Exports** — Markdown, Excel, CSV and JSON reports plus company lists.
-- **Platforms** — BOSS data via generic JSON import (e.g. exported by the optional open-source `ai-job-app`); Liepin/Maimai public list collectors; LinkedIn list/JD enrichment through your own logged-in Chrome CDP session. No captcha/login bypass.
+> **v1 scope**: planning + import/analysis + optional local dashboard. **No live scraping, no job-board network calls, no browser-login access, no auto-apply.**
 
-## Quick start (Windows)
+## Shape
 
-Requirements: Python 3.11+. Optional: Node.js 18+ and Chrome for LinkedIn helper scripts.
+- **MCP Server**: `python -m job_scope.mcp_server` exposes 9 tools:
+  - `plan_job_search`, `expand_job_keywords`
+  - `list_projects`, `import_jobs`
+  - `get_project_overview`, `list_jobs`, `list_companies`, `export_research_report`
+  - `start_web_dashboard` (spawns/reuses a local dashboard, default `http://127.0.0.1:8788`)
+- **Agent Skill**: `skills/jobscope/SKILL.md` — when/how to chain the tools and how to stay honest about sample vs live data.
+- **DSH bundle template**: `packages/dsh-jobscope-mcp/` — rendered as a local MCP bundle by `scripts/build_dsh_bundle.py`.
+- **Optional local dashboard**: a visualization/backend helper, no longer the primary product entry.
+
+## Install from source
+
+Requires Python 3.11+.
 
 ```powershell
-git clone <your-repo-url> job-radar
-cd job-radar
+git clone https://github.com/jokerzzccc/jobscope.git
+cd jobscope
 powershell -ExecutionPolicy Bypass -File scripts\install.ps1
-powershell -ExecutionPolicy Bypass -File scripts\web.ps1   # http://127.0.0.1:8788
+powershell -ExecutionPolicy Bypass -File scripts\verify.ps1   # 80 tests
 ```
 
-On first launch, click **"先看示例数据" / "Load sample data"** to load 28 synthetic jobs. Try the **AI 调研助手 / AI Research Assistant** page even before importing any project.
-
-CLI:
+### DSH
 
 ```powershell
-.\scripts\run.ps1 plan "帮我在成都找 20K 以上的 AI 全栈岗位，外企优先"
-.\scripts\run.ps1 keywords "AI全栈"
-.\scripts\run.ps1 import data\samples\aijob_export_sample.json --keyword 软件开发 --city 成都 --demo
-powershell -ExecutionPolicy Bypass -File scripts\verify.ps1
+.\.venv\Scripts\python.exe scripts\build_dsh_bundle.py
+# DSH → Plugins → Add plugin → choose scripts\local\dsh-jobscope-mcp
+# or plugin_manager install_bundle(target="<repo>\scripts\local\dsh-jobscope-mcp")
 ```
 
-macOS/Linux:
+The generated bundle is gitignored because it embeds machine-specific absolute paths. After installation, tools appear as `mcp__jobscope__<tool>`.
 
-```bash
-python3.11 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-PYTHONPATH=src python -m job_scope plan "AI full stack roles in Chengdu, 20K+, prefer foreign companies"
-PYTHONPATH=src python -m unittest discover -s tests -v
+### Codex CLI / IDE
+
+Codex CLI and the IDE extension share MCP configuration (`~/.codex/config.toml`, or project `.codex/config.toml`).
+
+```powershell
+.\.venv\Scripts\python.exe scripts\mcp_client_config.py --format codex
+# merge output into Codex config.toml, then install the skill:
+New-Item -ItemType Directory -Force "$HOME\.codex\skills\jobscope" | Out-Null
+Copy-Item -Recurse -Force skills\jobscope\* "$HOME\.codex\skills\jobscope\"
 ```
+
+See [OpenAI Codex MCP](https://developers.openai.com/codex/mcp) and [Codex Skills](https://developers.openai.com/codex/skills) for current client details. The template lives in `integrations/codex.toml.example`.
+
+### Claude Code / Cursor / other MCP clients
+
+```powershell
+.\.venv\Scripts\python.exe scripts\mcp_client_config.py --format json
+```
+
+Add the `mcpServers.jobscope` entry to the client's MCP config; reuse the same `skills/jobscope/SKILL.md` where the client supports skills. MCP tool descriptions contain the workflow even without skill support.
+
+## Example conversations
+
+**Planning only**
+
+- User: *"AI full-stack roles in Chengdu, 20K+, prefer foreign companies or official career sites — what should I search on each platform?"*
+- Assistant calls `plan_job_search` → tokens (AI / full-stack·application), matched direction, Chinese and English platform queries, include/exclude signals, and next steps. No live job data is claimed.
+
+**Analyze your own JSON**
+
+- User: *"Here is my exported jobs JSON (path ...). Build an AI · Chengdu project and analyze salary, roles and companies."*
+- Assistant: `list_projects` → `import_jobs(file_path=..., keyword="AI", city="成都")` → `get_project_overview` → `list_jobs` / `list_companies` → `export_research_report`.
+
+**Show the dashboard**
+
+- User: *"Open the dashboard."*
+- Assistant calls `start_web_dashboard`; returns `url`, `pid`, active project (or says it reused a running dashboard). Only listens on `127.0.0.1`; data stays local.
+
+The repository includes 28 synthetic demo jobs at `data/samples/aijob_export_sample.json` (`mock-*` IDs, `example.invalid` URLs). Use `is_demo: true` when importing them; they are not real market data.
+
+## Supported keyword directions
+
+Offline bilingual lexicon (Chinese, English and mixed input): Java, backend/server, full-stack, AI full-stack/application, AI Agent/LLM applications, algorithms/ML/CV, data, frontend, QA/testing, DevOps/SRE, embedded/firmware, product manager, general software development. Unknown keywords fall back to the original keyword only.
+
+## v1 boundaries and privacy
+
+- No live collection; MCP server only processes JSON you provide and stores it locally (`data/`, `output/` by default; override with `JOB_SCOPE_DATA_DIR` / `JOB_SCOPE_OUTPUT_DIR`).
+- Sample counts are not a market census; anonymous/headhunter jobs count in job stats but not in company counts/rankings.
+- Ownership/review info is based on public or optional local evidence and is not independently verified; not finding a review means no data, not no opinions.
+- Repeated imports are cumulative upserts; cross-platform jobs are not deduplicated; this is not strictly "currently open" data.
+- Real data never ships in the public repo. Run `python scripts/check_public_files.py` before pushing. See [docs/open-source/README.md](docs/open-source/README.md).
 
 ## Documentation
 
-- [Documentation hub (Chinese)](docs/README.md)
+- [Docs hub (Chinese)](docs/README.md)
 - [Product docs](docs/product/README.md) · [Engineering docs](docs/engineering/README.md)
-- [Open-source release boundary: what must NOT be pushed](docs/open-source/README.md)
-- [Pre-push checklist](docs/open-source/RELEASE_CHECKLIST.md)
+- [MCP server & AI client integration](docs/engineering/07-MCP服务与AI客户端接入.md)
 - [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Privacy](PRIVACY.md) · [Third-party notices](THIRD_PARTY.md)
-
-## Public vs. private data
-
-- **Committed**: source code, tests, public docs, synthetic sample (`data/samples/aijob_export_sample.json`, `mock-*` IDs, `example.invalid` URLs), examples, governance files.
-- **Never committed** (ignored by `.gitignore`): `data/browser-profiles/` (login state/cookies), `data/job_scope.db`, `data/imports/`, `data/company_reviews.json`, `output/`, `tech/` (raw research, third-party repo copies, real screenshots), private execution logs and historical docs.
-- Before pushing, run `python scripts/check_public_files.py`. It rejects private paths, common credential patterns, personal absolute paths and non-synthetic sample files. Never bypass it with `git add -f`.
-
-## Compliance
-
-Use only public pages or sessions you are explicitly authorized to access. Do not bypass login, captcha, paywalls, rate limits or other access controls. Platform names and trademarks belong to their respective owners. Third-party dependencies/notices: [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ## License
 
-[MIT](LICENSE) for code and documentation; third-party platform content/data is not covered by this license.
-
+[MIT](LICENSE) for code and documentation; third-party platform content/data are not covered by this license.

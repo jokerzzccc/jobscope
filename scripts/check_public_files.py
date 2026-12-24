@@ -18,7 +18,7 @@ FORBIDDEN_PREFIXES = (
     "data/browser-profiles/", "data/imports/", "output/", "tech/", "logs/",
     "docs/private/", "docs/execution/local/", "docs/product/history/",
     "docs/engineering/history/", "docs/archive/",
-    ".venv/", "node_modules/", ".tmp-",
+    ".venv/", "node_modules/", ".tmp-", "scripts/local/",
 )
 FORBIDDEN_FILES = {
     "data/job_scope.db", "data/company_reviews.json",
@@ -46,6 +46,7 @@ REQUIRED_PUBLIC = (
     "README.md", "LICENSE", "SECURITY.md", "PRIVACY.md", "CONTRIBUTING.md",
     "CODE_OF_CONDUCT.md", "THIRD_PARTY.md", ".gitignore",
     "docs/README.md", "docs/open-source/README.md",
+    "skills/jobscope/SKILL.md", "packages/dsh-jobscope-mcp/package.json",
     "data/samples/aijob_export_sample.json",
 )
 
