@@ -1,0 +1,15 @@
+{
+  "name": "jobscope-radar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JobScope optional Node helpers for authorized LinkedIn collection and JD enrichment",
+  "license": "MIT",
+  "scripts": {
+    "collect:linkedin": "node scripts/platforms/collect_linkedin.cjs",
+    "enrich:linkedin": "node scripts/platforms/enrich_linkedin_details.cjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.50.0"
+  }
+}
+

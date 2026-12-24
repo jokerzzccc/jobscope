@@ -1,0 +1,1147 @@
+[
+  {
+    "id": "mock-app-id-001",
+    "source": "boss",
+    "externalId": "demo-0001",
+    "title": "软件开发工程师（腾讯云后台方向）",
+    "company": "腾讯科技（成都）有限公司",
+    "salary": "20-35K·16薪",
+    "location": "成都·高新区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "10000人以上",
+    "companyStage": "已上市",
+    "industry": "互联网",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "Redis",
+      "微服务"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "股票期权",
+      "年度体检"
+    ],
+    "description": "负责云平台后台服务的设计与开发，参与高并发微服务架构建设，使用 Java、Spring Boot、MySQL、Redis，保障系统稳定性与可扩展性。",
+    "sourceUrl": "https://example.invalid/demo-job/0001",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-16T18:00:00+08:00",
+    "lastSeen": "2026-12-21T13:00:00+08:00",
+    "isNew": true,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-002",
+    "source": "boss",
+    "externalId": "demo-0002",
+    "title": "高级前端开发工程师",
+    "company": "腾讯科技（成都）有限公司",
+    "salary": "22-40K·16薪",
+    "location": "成都·高新区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "10000人以上",
+    "companyStage": "已上市",
+    "industry": "互联网",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Vue",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "股票期权"
+    ],
+    "description": "负责 Web 控制台与数据可视化产品的前端架构设计，使用 React、TypeScript 开发高质量可复用组件，与设计和后端协作交付。",
+    "sourceUrl": "https://example.invalid/demo-job/0002",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-13T18:00:00+08:00",
+    "lastSeen": "2026-12-21T08:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-003",
+    "source": "boss",
+    "externalId": "demo-0003",
+    "title": "测试开发工程师",
+    "company": "腾讯科技（成都）有限公司",
+    "salary": "18-30K·15薪",
+    "location": "成都·高新区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "10000人以上",
+    "companyStage": "已上市",
+    "industry": "互联网",
+    "skills": [
+      "测试开发",
+      "自动化测试",
+      "Python",
+      "Linux",
+      "MySQL"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "带薪年假"
+    ],
+    "description": "负责云产品的自动化测试平台建设，编写 Python 自动化测试用例，搭建持续集成与接口测试体系，定位服务端质量问题。",
+    "sourceUrl": "https://example.invalid/demo-job/0003",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-19T18:00:00+08:00",
+    "lastSeen": "2026-12-21T03:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-004",
+    "source": "boss",
+    "externalId": "demo-0004",
+    "title": "后台开发工程师（Go方向）",
+    "company": "腾讯科技（成都）有限公司",
+    "salary": "25-45K·16薪",
+    "location": "成都·高新区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "10000人以上",
+    "companyStage": "已上市",
+    "industry": "互联网",
+    "skills": [
+      "Go",
+      "Golang",
+      "微服务",
+      "Redis",
+      "Kafka"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "股票期权",
+      "年度体检"
+    ],
+    "description": "参与消息与内容平台后台研发，使用 Go 构建高并发微服务，熟悉 Redis、Kafka、MySQL 等常用组件。",
+    "sourceUrl": "https://example.invalid/demo-job/0004",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-16T18:00:00+08:00",
+    "lastSeen": "2026-12-20T22:00:00+08:00",
+    "isNew": true,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-005",
+    "source": "boss",
+    "externalId": "demo-0005",
+    "title": "高级软件开发工程师",
+    "company": "极米科技股份有限公司",
+    "salary": "20-35K·14薪",
+    "location": "成都·高新区",
+    "experience": "5-10年",
+    "degree": "本科",
+    "companyScale": "1000-9999人",
+    "companyStage": "已上市",
+    "industry": "智能硬件",
+    "skills": [
+      "C++",
+      "Linux",
+      "多线程",
+      "MySQL"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "带薪年假",
+      "年度体检"
+    ],
+    "description": "负责智能投影设备相关软件系统的设计开发与性能优化，使用 C++、Linux 和多线程技术，参与系统架构设计。",
+    "sourceUrl": "https://example.invalid/demo-job/0005",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-13T18:00:00+08:00",
+    "lastSeen": "2026-12-20T17:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-006",
+    "source": "boss",
+    "externalId": "demo-0006",
+    "title": "嵌入式软件工程师",
+    "company": "极米科技股份有限公司",
+    "salary": "15-25K·14薪",
+    "location": "成都·高新区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "1000-9999人",
+    "companyStage": "已上市",
+    "industry": "智能硬件",
+    "skills": [
+      "C语言",
+      "嵌入式",
+      "RTOS",
+      "ARM"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "餐补"
+    ],
+    "description": "负责嵌入式系统驱动及应用层开发，熟悉 C 语言、RTOS、ARM 平台，参与智能硬件新产品的软件调试。",
+    "sourceUrl": "https://example.invalid/demo-job/0006",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-19T18:00:00+08:00",
+    "lastSeen": "2026-12-20T12:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-007",
+    "source": "boss",
+    "externalId": "demo-0007",
+    "title": "算法工程师（视觉方向）",
+    "company": "极米科技股份有限公司",
+    "salary": "25-40K·15薪",
+    "location": "成都·高新区",
+    "experience": "3-5年",
+    "degree": "硕士",
+    "companyScale": "1000-9999人",
+    "companyStage": "已上市",
+    "industry": "智能硬件",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "计算机视觉",
+      "深度学习"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "股票期权",
+      "年度体检"
+    ],
+    "description": "负责图像处理与计算机视觉算法研发，基于 PyTorch 进行模型训练与部署，解决投影显示场景的画质与对焦问题。",
+    "sourceUrl": "https://example.invalid/demo-job/0007",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-16T18:00:00+08:00",
+    "lastSeen": "2026-12-20T07:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-008",
+    "source": "boss",
+    "externalId": "demo-0008",
+    "title": "软件测试工程师",
+    "company": "极米科技股份有限公司",
+    "salary": "12-18K·13薪",
+    "location": "成都·高新区",
+    "experience": "1-3年",
+    "degree": "本科",
+    "companyScale": "1000-9999人",
+    "companyStage": "已上市",
+    "industry": "智能硬件",
+    "skills": [
+      "软件测试",
+      "自动化测试",
+      "Linux"
+    ],
+    "welfare": [
+      "五险一金",
+      "带薪年假",
+      "节日福利"
+    ],
+    "description": "负责智能终端软件的功能测试、自动化测试与缺陷跟踪，使用 Linux 环境搭建测试环境，推动研发提升交付质量。",
+    "sourceUrl": "https://example.invalid/demo-job/0008",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-13T18:00:00+08:00",
+    "lastSeen": "2026-12-20T02:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-009",
+    "source": "boss",
+    "externalId": "demo-0009",
+    "title": "软件开发工程师（客户端基础架构）",
+    "company": "成都字节跳动科技有限公司",
+    "salary": "25-45K·15薪",
+    "location": "成都·武侯区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "10000人以上",
+    "companyStage": "不需要融资",
+    "industry": "互联网",
+    "skills": [
+      "C++",
+      "Android",
+      "多线程",
+      "性能优化"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "股票期权",
+      "免费三餐"
+    ],
+    "description": "负责移动客户端基础架构设计与性能优化，使用 C++、Android 相关技术，提升客户端稳定性与研发效率。",
+    "sourceUrl": "https://example.invalid/demo-job/0009",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-19T18:00:00+08:00",
+    "lastSeen": "2026-12-19T21:00:00+08:00",
+    "isNew": true,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-010",
+    "source": "boss",
+    "externalId": "demo-0010",
+    "title": "后端开发工程师（内容平台）",
+    "company": "成都字节跳动科技有限公司",
+    "salary": "25-45K·15薪",
+    "location": "成都·武侯区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "10000人以上",
+    "companyStage": "不需要融资",
+    "industry": "互联网",
+    "skills": [
+      "Go",
+      "MySQL",
+      "Redis",
+      "微服务",
+      "高并发"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "股票期权",
+      "免费三餐"
+    ],
+    "description": "负责内容平台后端服务研发，使用 Go、MySQL、Redis 构建高并发微服务体系，参与容量规划与稳定性建设。",
+    "sourceUrl": "https://example.invalid/demo-job/0010",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-16T18:00:00+08:00",
+    "lastSeen": "2026-12-19T16:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-011",
+    "source": "boss",
+    "externalId": "demo-0011",
+    "title": "前端开发工程师",
+    "company": "成都字节跳动科技有限公司",
+    "salary": "20-35K·14薪",
+    "location": "成都·武侯区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "10000人以上",
+    "companyStage": "不需要融资",
+    "industry": "互联网",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "HTML",
+      "CSS"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "餐补"
+    ],
+    "description": "负责内容创作平台的前端研发，使用 React、TypeScript、Node.js，持续优化页面性能与研发体验。",
+    "sourceUrl": "https://example.invalid/demo-job/0011",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-13T18:00:00+08:00",
+    "lastSeen": "2026-12-19T11:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-012",
+    "source": "boss",
+    "externalId": "demo-0012",
+    "title": "软件开发工程师（到店业务）",
+    "company": "成都三快科技有限公司",
+    "salary": "22-38K·15薪",
+    "location": "成都·高新区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "10000人以上",
+    "companyStage": "已上市",
+    "industry": "互联网",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "分布式",
+      "微服务"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "带薪年假",
+      "年度体检"
+    ],
+    "description": "负责到店业务后台系统研发，使用 Java、Spring Boot、MySQL 构建分布式微服务，支持业务快速迭代。",
+    "sourceUrl": "https://example.invalid/demo-job/0012",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-19T18:00:00+08:00",
+    "lastSeen": "2026-12-19T06:00:00+08:00",
+    "isNew": true,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-013",
+    "source": "boss",
+    "externalId": "demo-0013",
+    "title": "数据开发工程师",
+    "company": "成都三快科技有限公司",
+    "salary": "22-35K·15薪",
+    "location": "成都·高新区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "10000人以上",
+    "companyStage": "已上市",
+    "industry": "互联网",
+    "skills": [
+      "数据开发",
+      "Spark",
+      "Flink",
+      "Hive",
+      "数仓"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "餐补"
+    ],
+    "description": "负责业务数据仓库与实时数据链路建设，使用 Spark、Flink、Hive 进行数据开发，支持经营分析与数据产品。",
+    "sourceUrl": "https://example.invalid/demo-job/0013",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-16T18:00:00+08:00",
+    "lastSeen": "2026-12-19T01:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-014",
+    "source": "boss",
+    "externalId": "demo-0014",
+    "title": "移动端开发工程师",
+    "company": "成都三快科技有限公司",
+    "salary": "20-35K·15薪",
+    "location": "成都·高新区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "10000人以上",
+    "companyStage": "已上市",
+    "industry": "互联网",
+    "skills": [
+      "Flutter",
+      "Android",
+      "Kotlin",
+      "客户端"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "年度体检"
+    ],
+    "description": "负责移动端业务功能开发与性能优化，使用 Flutter、Kotlin 等客户端技术，参与跨端技术方案设计。",
+    "sourceUrl": "https://example.invalid/demo-job/0014",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-13T18:00:00+08:00",
+    "lastSeen": "2026-12-18T20:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-015",
+    "source": "boss",
+    "externalId": "demo-0015",
+    "title": "软件开发工程师（英语学习产品）",
+    "company": "成都超有爱科技有限公司",
+    "salary": "18-30K·14薪",
+    "location": "成都·高新区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "500-999人",
+    "companyStage": "D轮及以上",
+    "industry": "在线教育",
+    "skills": [
+      "Java",
+      "Spring",
+      "MySQL",
+      "Redis"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "带薪年假",
+      "弹性工作"
+    ],
+    "description": "负责英语学习产品后台服务研发，使用 Java、Spring、MySQL、Redis，参与课程与学习数据相关的系统设计。",
+    "sourceUrl": "https://example.invalid/demo-job/0015",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-19T18:00:00+08:00",
+    "lastSeen": "2026-12-21T15:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-016",
+    "source": "boss",
+    "externalId": "demo-0016",
+    "title": "全栈开发工程师",
+    "company": "成都超有爱科技有限公司",
+    "salary": "18-30K·14薪",
+    "location": "成都·高新区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "500-999人",
+    "companyStage": "D轮及以上",
+    "industry": "在线教育",
+    "skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "全栈",
+      "PostgreSQL"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "弹性工作"
+    ],
+    "description": "负责学习产品的前后端开发，使用 TypeScript、React、Node.js、PostgreSQL，独立完成中等规模功能模块交付。",
+    "sourceUrl": "https://example.invalid/demo-job/0016",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-16T18:00:00+08:00",
+    "lastSeen": "2026-12-21T10:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-017",
+    "source": "boss",
+    "externalId": "demo-0017",
+    "title": "测试开发工程师",
+    "company": "成都超有爱科技有限公司",
+    "salary": "15-25K·13薪",
+    "location": "成都·高新区",
+    "experience": "1-3年",
+    "degree": "本科",
+    "companyScale": "500-999人",
+    "companyStage": "D轮及以上",
+    "industry": "在线教育",
+    "skills": [
+      "测试开发",
+      "Python",
+      "自动化测试",
+      "接口测试"
+    ],
+    "welfare": [
+      "五险一金",
+      "带薪年假",
+      "年度体检"
+    ],
+    "description": "负责移动端与 Web 产品的自动化测试建设，使用 Python 编写接口测试与回归测试，提升版本交付质量。",
+    "sourceUrl": "https://example.invalid/demo-job/0017",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-13T18:00:00+08:00",
+    "lastSeen": "2026-12-21T05:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-018",
+    "source": "boss",
+    "externalId": "demo-0018",
+    "title": "大数据开发工程师",
+    "company": "成都超有爱科技有限公司",
+    "salary": "20-32K·14薪",
+    "location": "成都·高新区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "500-999人",
+    "companyStage": "D轮及以上",
+    "industry": "在线教育",
+    "skills": [
+      "数据开发",
+      "Spark",
+      "Hive",
+      "大数据",
+      "ETL"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "带薪年假"
+    ],
+    "description": "负责学习行为数据的采集、清洗与数仓建模，使用 Spark、Hive 进行大数据开发，支撑业务报表与增长分析。",
+    "sourceUrl": "https://example.invalid/demo-job/0018",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-19T18:00:00+08:00",
+    "lastSeen": "2026-12-21T00:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-019",
+    "source": "boss",
+    "externalId": "demo-0019",
+    "title": "软件开发工程师（Java）",
+    "company": "成都数联智创科技有限公司",
+    "salary": "12-18K·13薪",
+    "location": "成都·天府新区",
+    "experience": "1-3年",
+    "degree": "本科",
+    "companyScale": "100-499人",
+    "companyStage": "A轮",
+    "industry": "企业服务",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "MyBatis"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "餐补"
+    ],
+    "description": "负责企业协同 SaaS 产品后台模块开发，使用 Java、Spring Boot、MySQL、MyBatis，编写接口文档并配合联调。",
+    "sourceUrl": "https://example.invalid/demo-job/0019",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-16T18:00:00+08:00",
+    "lastSeen": "2026-12-20T19:00:00+08:00",
+    "isNew": true,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-020",
+    "source": "boss",
+    "externalId": "demo-0020",
+    "title": "前端开发工程师（Vue）",
+    "company": "成都数联智创科技有限公司",
+    "salary": "10-16K·13薪",
+    "location": "成都·天府新区",
+    "experience": "1-3年",
+    "degree": "大专",
+    "companyScale": "100-499人",
+    "companyStage": "A轮",
+    "industry": "企业服务",
+    "skills": [
+      "Vue",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "TypeScript"
+    ],
+    "welfare": [
+      "五险一金",
+      "带薪年假",
+      "周末双休"
+    ],
+    "description": "负责企业中后台管理系统的前端开发，使用 Vue、TypeScript、Element Plus 实现业务页面与组件，配合产品完成交付。",
+    "sourceUrl": "https://example.invalid/demo-job/0020",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-13T18:00:00+08:00",
+    "lastSeen": "2026-12-20T14:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-021",
+    "source": "boss",
+    "externalId": "demo-0021",
+    "title": "运维开发工程师",
+    "company": "成都数联智创科技有限公司",
+    "salary": "12-20K·13薪",
+    "location": "成都·双流区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "100-499人",
+    "companyStage": "A轮",
+    "industry": "企业服务",
+    "skills": [
+      "运维",
+      "DevOps",
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Python"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "年度体检"
+    ],
+    "description": "负责云上基础设施维护与运维自动化平台研发，熟悉 Linux、Docker、Kubernetes，使用 Python 编写自动化运维工具。",
+    "sourceUrl": "https://example.invalid/demo-job/0021",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-19T18:00:00+08:00",
+    "lastSeen": "2026-12-20T09:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-022",
+    "source": "boss",
+    "externalId": "demo-0022",
+    "title": "Python开发工程师（AI应用）",
+    "company": "成都数联智创科技有限公司",
+    "salary": "面议",
+    "location": "成都·天府新区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "100-499人",
+    "companyStage": "A轮",
+    "industry": "企业服务",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "LLM",
+      "RAG"
+    ],
+    "welfare": [
+      "五险一金",
+      "股票期权",
+      "弹性工作"
+    ],
+    "description": "负责企业内部知识库与 AI 应用后端开发，使用 Python、FastAPI，结合大模型与 RAG 提升文档检索和问答效果。",
+    "sourceUrl": "https://example.invalid/demo-job/0022",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-16T18:00:00+08:00",
+    "lastSeen": "2026-12-20T04:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-023",
+    "source": "boss",
+    "externalId": "demo-0023",
+    "title": "嵌入式软件开发工程师",
+    "company": "成都芯软科技有限公司",
+    "salary": "15-25K·14薪",
+    "location": "成都·郫都区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "100-499人",
+    "companyStage": "未融资",
+    "industry": "电子/半导体",
+    "skills": [
+      "C语言",
+      "嵌入式",
+      "STM32",
+      "RTOS",
+      "驱动开发"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "餐补",
+      "免费班车"
+    ],
+    "description": "负责工业控制设备嵌入式软件开发，使用 C 语言、STM32、RTOS，参与驱动移植、通信协议与产品调试。",
+    "sourceUrl": "https://example.invalid/demo-job/0023",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-13T18:00:00+08:00",
+    "lastSeen": "2026-12-19T23:00:00+08:00",
+    "isNew": true,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-024",
+    "source": "boss",
+    "externalId": "demo-0024",
+    "title": "C++开发工程师",
+    "company": "成都芯软科技有限公司",
+    "salary": "15-25K·14薪",
+    "location": "成都·郫都区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "100-499人",
+    "companyStage": "未融资",
+    "industry": "电子/半导体",
+    "skills": [
+      "C++",
+      "Linux",
+      "多线程",
+      "网络编程"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "免费班车"
+    ],
+    "description": "负责设备上位机软件与通信服务研发，使用 C++、Linux、多线程与网络编程，优化数据采集与处理性能。",
+    "sourceUrl": "https://example.invalid/demo-job/0024",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-19T18:00:00+08:00",
+    "lastSeen": "2026-12-19T18:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-025",
+    "source": "boss",
+    "externalId": "demo-0025",
+    "title": "测试工程师",
+    "company": "成都芯软科技有限公司",
+    "salary": "9-14K·13薪",
+    "location": "成都·郫都区",
+    "experience": "1-3年",
+    "degree": "大专",
+    "companyScale": "100-499人",
+    "companyStage": "未融资",
+    "industry": "电子/半导体",
+    "skills": [
+      "功能测试",
+      "性能测试",
+      "Linux"
+    ],
+    "welfare": [
+      "五险一金",
+      "带薪年假",
+      "餐补"
+    ],
+    "description": "负责软硬件产品的功能测试与性能测试，编写测试用例与缺陷报告，使用 Linux 环境复现和定位问题。",
+    "sourceUrl": "https://example.invalid/demo-job/0025",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-16T18:00:00+08:00",
+    "lastSeen": "2026-12-19T13:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-026",
+    "source": "boss",
+    "externalId": "demo-0026",
+    "title": "软件开发工程师（全栈方向）",
+    "company": "成都云启互动科技有限公司",
+    "salary": "15-25K",
+    "location": "成都·成华区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "100-499人",
+    "companyStage": "未融资",
+    "industry": "游戏/互动娱乐",
+    "skills": [
+      "全栈",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "MySQL"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "零食下午茶",
+      "弹性工作"
+    ],
+    "description": "负责互动娱乐产品的前后端开发，使用 TypeScript、React、Node.js、MySQL，参与活动系统与运营后台建设。",
+    "sourceUrl": "https://example.invalid/demo-job/0026",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-13T18:00:00+08:00",
+    "lastSeen": "2026-12-19T08:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-027",
+    "source": "boss",
+    "externalId": "demo-0027",
+    "title": "游戏客户端开发工程师",
+    "company": "成都云启互动科技有限公司",
+    "salary": "15-25K·14薪",
+    "location": "成都·成华区",
+    "experience": "3-5年",
+    "degree": "本科",
+    "companyScale": "100-499人",
+    "companyStage": "未融资",
+    "industry": "游戏/互动娱乐",
+    "skills": [
+      "C++",
+      "Unity",
+      "客户端",
+      "游戏客户端"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "带薪年假",
+      "零食下午茶"
+    ],
+    "description": "负责休闲游戏客户端功能开发与性能优化，使用 Unity、C++，与策划和美术协作完成玩法与界面实现。",
+    "sourceUrl": "https://example.invalid/demo-job/0027",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-19T18:00:00+08:00",
+    "lastSeen": "2026-12-19T03:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  },
+  {
+    "id": "mock-app-id-028",
+    "source": "boss",
+    "externalId": "demo-0028",
+    "title": "算法工程师（推荐方向）",
+    "company": "成都云启互动科技有限公司",
+    "salary": "20-35K·14薪",
+    "location": "成都·成华区",
+    "experience": "3-5年",
+    "degree": "硕士",
+    "companyScale": "100-499人",
+    "companyStage": "未融资",
+    "industry": "游戏/互动娱乐",
+    "skills": [
+      "Python",
+      "推荐算法",
+      "机器学习",
+      "PyTorch"
+    ],
+    "welfare": [
+      "五险一金",
+      "年终奖",
+      "股票期权"
+    ],
+    "description": "负责游戏社区内容推荐算法研发，使用 Python、PyTorch 进行召回与排序模型训练，优化用户内容消费体验。",
+    "sourceUrl": "https://example.invalid/demo-job/0028",
+    "bossName": "示例招聘者（不导入）",
+    "bossTitle": "HRBP",
+    "firstSeen": "2026-12-16T18:00:00+08:00",
+    "lastSeen": "2026-12-18T22:00:00+08:00",
+    "isNew": false,
+    "fit": {
+      "overallScore": 88,
+      "summary": "演示用匹配信息，导入时应被忽略"
+    },
+    "greeting": "演示招呼语，导入时应被忽略",
+    "application": {
+      "status": "demo"
+    }
+  }
+]

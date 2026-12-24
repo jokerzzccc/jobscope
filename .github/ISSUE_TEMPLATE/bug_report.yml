@@ -1,0 +1,41 @@
+name: Bug report / 缺陷报告
+description: 报告可复现的产品或代码问题（请勿附带私密数据）
+title: "[Bug] "
+labels: [ bug ]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请使用**合成示例数据**复现，不要贴真实 Cookie、令牌、简历、招聘者/候选人个人信息或私有截图。安全问题请走 SECURITY.md 的私密渠道。
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题描述
+      description: 实际发生了什么？期望是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 使用的命令/页面/输入（用示例数据）
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本/commit
+  - type: dropdown
+    id: env
+    attributes:
+      label: 运行环境
+      options:
+        - Windows / PowerShell
+        - macOS / Linux
+        - 其他
+  - type: textarea
+    id: logs
+    attributes:
+      label: 错误信息/日志（请先脱敏）
+      render: text
+

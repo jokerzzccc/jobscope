@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>岗位调研台 · JobScope</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='2' y='2' width='36' height='36' rx='11' fill='%230d5a52'/%3E%3Cpath d='M12 28V12h6.5c4.2 0 6.8 2.1 6.8 5.3 0 3.2-2.6 5.3-6.8 5.3H16V28z' fill='%23f6efdf'/%3E%3Ccircle cx='29.5' cy='27.5' r='3' fill='%23cf8532'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#/overview" aria-label="岗位调研台首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="42" height="42">
+            <rect x="2" y="2" width="36" height="36" rx="11" fill="#f6efdf"/>
+            <path d="M12.5 28.5V12h6.2c4.1 0 6.6 2 6.6 5.1 0 3.2-2.5 5.1-6.6 5.1h-2.6v6.3z" fill="#0d5a52"/>
+            <circle cx="29.2" cy="27.5" r="3" fill="#cf8532"/>
+            <path d="M16 12.5v0" stroke="#f6efdf" stroke-width="0"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-cn">岗位调研台</span>
+          <span class="brand-en">JobScope · 本地调研</span>
+        </span>
+      </a>
+      <nav class="nav" id="nav" aria-label="主导航"></nav>
+      <div class="sidebar-foot">
+        <div class="side-scope" id="sideScope"></div>
+        <p class="local-note"><span class="dot"></span>本地优先 · 数据不离开这台电脑</p>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-scope">
+          <span class="topbar-label">当前调研</span>
+          <select id="projectSelect" class="select project-select" aria-label="切换调研项目"></select>
+          <button id="projectAddBtn" class="icon-btn" type="button" title="新建调研项目" aria-label="新建调研项目">＋</button>
+        </div>
+        <div class="topbar-actions">
+          <button id="openImportBtn" class="btn btn-ghost" type="button">
+            <span data-icon="upload"></span>导入数据
+          </button>
+          <button id="openExportBtn" class="btn btn-primary" type="button">
+            <span data-icon="download"></span>生成报告
+          </button>
+        </div>
+      </header>
+      <main id="content" tabindex="-1">
+        <div class="loading-panel"><span class="spinner dark"></span><span>正在打开本地调研台…</span></div>
+      </main>
+      <footer class="page-foot">
+        <span>岗位调研台 JobScope</span>
+        <span class="foot-sep">·</span>
+        <span>岗位样本来自求职舱导出的 BOSS 数据</span>
+        <span class="foot-sep">·</span>
+        <span>官网信息来自企业公开招聘页面/接口</span>
+      </footer>
+    </div>
+  </div>
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+  <div id="modalRoot"></div>
+</body>
+</html>

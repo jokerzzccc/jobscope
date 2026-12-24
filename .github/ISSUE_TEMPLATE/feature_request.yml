@@ -1,0 +1,27 @@
+name: Feature request / 功能建议
+description: 建议新的岗位方向词库、平台能力、分析或体验改进
+title: "[Feature] "
+labels: [ enhancement ]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题
+      description: 谁在什么场景下遇到了什么困难？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 方案或例子
+      description: 例如新增岗位关键词/中英文说法、期望的搜索词、页面交互等
+  - type: checkboxes
+    id: boundary
+    attributes:
+      label: 边界确认
+      options:
+        - label: 方案只使用公开页面或用户授权会话，不绕过登录/验证码/安全校验
+          required: true
+        - label: 不要求把真实采集数据或他人个人信息提交到仓库
+          required: true
+

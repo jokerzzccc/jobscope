@@ -1,0 +1,50 @@
+# ── Python / 本机环境 ─────────────────────────────────────────────
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.npm-cache/
+.env
+.env.*
+!.env.example
+
+# ── 本地数据：默认全部不入库，仅白名单放行合成示例 ─────────────────
+data/*
+!data/README.md
+!data/samples/
+!data/samples/**
+!data/company_reviews.example.json
+data/company_reviews.json
+data/browser-profiles/
+data/imports/
+data/*.db
+data/*.sqlite*
+*.cookies
+*.token
+*.key
+*.pem
+
+# ── 运行产物与真实报告/名单 ───────────────────────────────────────
+output/
+logs/
+.tmp-*/
+
+# ── 真实调研证据、第三方仓库副本、真实样本截图（只保留本机）──────
+tech/
+
+# ── 私有文档：真实执行日志、历史/归档、真实运行快照 ───────────────
+docs/private/
+docs/execution/local/
+docs/product/history/
+docs/engineering/history/
+docs/archive/
+scripts/local/
+
+# ── 其他 ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

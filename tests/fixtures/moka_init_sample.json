@@ -1,0 +1,837 @@
+{
+  "org": {
+    "id": "xgimi",
+    "name": "极米科技股份有限公司",
+    "logo": "https://public-cdn.mokahr.com/xgimi/f7b66915-93a5-4828-ad1c-74cd17984bbb.png",
+    "displayName": null,
+    "openWebsiteFooter": 1,
+    "openStoreInterview": null,
+    "authRecommenderByEmail": 1,
+    "authRecommenderByMobile": 0,
+    "recommenderInviteCode": null,
+    "dingdingCorpId": null,
+    "intro": "极米科技股份有限公司于2013年在成都高新区创立，是一家专注于新型显示领域，重点打造智能投影和激光电视等创新产品，集设计、研发、制造、销售和服务于一身的高新科创企业。2021年3月，极米科技成功登录上交所科创板。\n自成立以来，公司一直保持高增长速度发展，以提升产品用户体验为目标进行深入研发，在光机设计、硬件电路设计、整机结构设计、智能感知算法开发、画质优化算法开发、软件系统开发等方面掌握了多项核心技术和能力， 大幅提高了智能投影设备的性能和用户体验。根据IDC数据显示，自2018年打破外资品牌在中国投影机市场垄断之后，极米连续五年半获得出货量第一、连续三年半获得出货量和销售额双第一，并拉开了与跟随者的差距。在智能投影行业整体处于龙头地位。\n深耕十年，极米立足成都，业务辐射包括德国、英国、法国、日本、美国等100多个国家和地区，为全球超过500万终端用户提供产品和服务。",
+    "siteId": 166563,
+    "type": "social",
+    "siteName": "社会招聘",
+    "applyShareTitle": "共赴光影未来",
+    "applyShareLogo": null,
+    "applyShareSubtitle": "极米科技社会招聘",
+    "jobDepartmentShow": 0,
+    "jobFieldVisbility": "{\"发布时间\":true,\"所属部门\":false,\"职位类别\":true,\"工作经验\":false,\"招聘人数\":false,\"职位性质\":false,\"薪资范围\":false,\"__customs__\":[]}",
+    "webSettings": {
+      "nav": {
+        "logoHeight": 24,
+        "navTabFontSize": 14,
+        "type": "Nav",
+        "title": "导航栏模块",
+        "searchPresentType": "float",
+        "space": null,
+        "bgColor": "#6B8FD2",
+        "secondaryLogo": {
+          "url": "https://public-cdn.mokahr.com/xgimi/4f71d2d8-2662-472a-956f-84c421e67efe.png",
+          "width": 5139,
+          "height": 1205
+        },
+        "secondaryLogoHeight": 24,
+        "hasBg": false,
+        "textActiveColor": "#FFFFFF",
+        "logo": {
+          "url": "https://public-cdn.mokahr.com/xgimi/cd5a0857-0808-4d37-8f08-bb65bd82bb18.png",
+          "width": 5139,
+          "height": 1206
+        },
+        "menus": [
+          {
+            "type": "site",
+            "title": "",
+            "link": "",
+            "openInNewTab": false,
+            "hasLinkIcon": false,
+            "siteId": 164588,
+            "siteType": "social",
+            "siteName": "招聘首页",
+            "siteVersion": 2
+          },
+          {
+            "type": "site",
+            "title": "",
+            "link": "",
+            "openInNewTab": true,
+            "hasLinkIcon": false,
+            "siteId": 164562,
+            "siteType": "camp",
+            "siteName": "校园招聘",
+            "siteVersion": 2,
+            "fakeId": "1454978877"
+          },
+          {
+            "type": "site",
+            "title": "",
+            "link": "",
+            "openInNewTab": false,
+            "hasLinkIcon": false,
+            "siteId": 166563,
+            "siteType": "social",
+            "siteName": "社会招聘",
+            "siteVersion": 2,
+            "fakeId": "2766382708"
+          },
+          {
+            "type": "link",
+            "title": "极米商城",
+            "link": "xgimI.com",
+            "openInNewTab": true,
+            "hasLinkIcon": false,
+            "fakeId": "6693672594"
+          }
+        ],
+        "portalLabelTextColor": "#141933",
+        "secondaryTextActiveColor": "#FFFFFF",
+        "secondaryTextColor": "#141933",
+        "secondaryBgColor": null,
+        "backgroundColor": "",
+        "navTabPosition": "row",
+        "secondaryPortalLabelTextColor": "#141933",
+        "hasPortalLabel": false,
+        "textColor": "#FFFFFF",
+        "hasSecondaryPortalLabel": false,
+        "mainTitle": "在这里输入主标题",
+        "portalLabelBgColor": "#FFFFFF",
+        "secondaryPortalLabelBgColor": "#FFFFFF"
+      },
+      "footer": {
+        "logoHeight": "24",
+        "qrcodeDescColor": "#89909E",
+        "showLogo": true,
+        "qrcodeTextColor": "#FFFFFF",
+        "companyName": "© 2021-2022 极米科技",
+        "icpLicense": "京ICP备15060035号-3",
+        "enableLink": true,
+        "linkTitleColor": "#FFFFFF",
+        "qrcodes": [
+          {
+            "description": "公众号",
+            "url": "https://public-cdn.mokahr.com/xgimi/18511898-dff8-407c-8b7a-cd2a0e096ac3.jpeg",
+            "width": 237,
+            "height": 237
+          },
+          {
+            "url": "https://public-cdn.mokahr.com/xgimi/cfc3a956-a63f-4e33-b3ab-363c8eed41eb.jpeg",
+            "width": 718,
+            "height": 718,
+            "description": "小红书"
+          }
+        ],
+        "type": "Footer",
+        "title": "页尾",
+        "basicInfoPosition": "start",
+        "textColor": "#FFFFFF",
+        "linkModules": [
+          {
+            "title": "加入我们",
+            "links": [
+              {
+                "url": "https://shop.xgimi.com/about",
+                "linkTitle": "关于极米"
+              },
+              {
+                "url": "",
+                "linkTitle": "校园招聘"
+              },
+              {
+                "url": "",
+                "linkTitle": "社会招聘"
+              },
+              {
+                "linkTitle": "极米商城",
+                "url": "https://shop.xgimi.com/"
+              }
+            ]
+          }
+        ],
+        "layout": "vertical",
+        "qrcodeTitle": "扫码关注",
+        "enableQrcode": true,
+        "bgColor": "#141933",
+        "companyLink": "https://shop.xgimi.com/",
+        "logo": {
+          "url": "https://public-cdn.mokahr.com/xgimi/47bd64cd-1b3a-4c05-8922-7a6b420260da.png",
+          "width": 5139,
+          "height": 1206
+        },
+        "paddingTop": 40,
+        "linkTextColor": "#89909E",
+        "psbFiling": "京公网安备 11010802024479号"
+      },
+      "moduleEntries": {
+        "1343485666": {
+          "title": "文本模块",
+          "columnCount": 1,
+          "paddingTop": "20",
+          "paddingBottom": "20",
+          "bgColor": "",
+          "items": [
+            {
+              "content": "<p class=\"ql-align-center\"><span class=\"ql-size-32px\">办公地点</span></p>"
+            }
+          ],
+          "type": "Rich",
+          "id": "1343485666"
+        },
+        "2010864346": {
+          "title": "单图模块",
+          "imagePresentType": "fullscreen",
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "bgColor": "",
+          "type": "Image",
+          "id": "2010864346",
+          "imageInfo": {
+            "url": "https://public-cdn.mokahr.com/xgimi/277f8776-f519-411b-998d-b9db3985e171.png",
+            "width": 4800,
+            "height": 2700
+          }
+        },
+        "2204026441": {
+          "title": "单图模块",
+          "imagePresentType": "fullscreen",
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "bgColor": "",
+          "type": "Image",
+          "id": "2204026441",
+          "imageInfo": {
+            "url": "https://public-cdn.mokahr.com/xgimi/c33d30a9-9e66-4d3a-8314-4c9ad47b5986.png",
+            "width": 4800,
+            "height": 1794
+          }
+        },
+        "2550843015": {
+          "title": "职位模块",
+          "subTitle": "",
+          "showShading": false,
+          "hasBg": false,
+          "bgColor": "#FFFFFF",
+          "displayType": "zhineng",
+          "jobFilter": {},
+          "paddingBottom": "20",
+          "paddingTop": "20",
+          "items": [],
+          "column": 3,
+          "row": 5,
+          "moreTextColor": "#0068FF",
+          "radiusType": "UNION",
+          "radius": 8,
+          "jobEnableFields": [
+            "location"
+          ],
+          "enableBrandIcon": false,
+          "relatedJobPageId": "jobsList",
+          "type": "JobList",
+          "id": "2550843015",
+          "zhinengBgDefaultStyle": ""
+        },
+        "3357496155": {
+          "title": "单图模块",
+          "imagePresentType": "fullscreen",
+          "paddingTop": 0,
+          "paddingBottom": 10,
+          "bgColor": "",
+          "type": "Image",
+          "id": "3357496155",
+          "imageInfo": {
+            "url": "https://public-cdn.mokahr.com/xgimi/05569f3c-1d8b-4ab8-b984-62e8198bd968.png",
+            "width": 2880,
+            "height": 1020
+          }
+        },
+        "8862784583": {
+          "title": "文本模块",
+          "columnCount": 1,
+          "paddingTop": 50,
+          "paddingBottom": 30,
+          "bgColor": "",
+          "items": [
+            {
+              "content": "<p class=\"ql-align-center\"><span class=\"ql-size-32px\">在招岗位</span></p>"
+            }
+          ],
+          "type": "Rich",
+          "id": "8862784583"
+        },
+        "7355389599": {
+          "title": "文本模块",
+          "columnCount": 1,
+          "paddingTop": 30,
+          "paddingBottom": 0,
+          "bgColor": "",
+          "items": [
+            {
+              "content": "<p class=\"ql-align-center\"><span class=\"ql-size-32px\">经典产品</span></p>"
+            }
+          ],
+          "type": "Rich",
+          "id": "7355389599"
+        },
+        "7998938582": {
+          "title": "单图模块",
+          "imagePresentType": "fullscreen",
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "bgColor": "",
+          "type": "Image",
+          "id": "7998938582",
+          "imageInfo": {
+            "url": "https://public-cdn.mokahr.com/xgimi/b7c2d965-d6f8-4ffb-a85e-0f72ebf8d047.jpg",
+            "width": 4800,
+            "height": 2700
+          }
+        },
+        "5686846507": {
+          "title": "Banner模块",
+          "mainTitle": "共赴光影未来",
+          "mainTitleColor": "#FFFFFF",
+          "mainTitleWeight": "bold",
+          "mainTitleEnable": true,
+          "subtitle": "副标题",
+          "subtitleColor": "#FFFFFF",
+          "subtitleWeight": "normal",
+          "subtitleEnable": false,
+          "template": "fullscreen",
+          "paddingTop": "0",
+          "paddingBottom": "0",
+          "bgColor": "",
+          "images": [
+            {
+              "url": "https://public-cdn.mokahr.com/xgimi/983a8419-97e4-4ff0-9936-08c7f9f5d98e.png",
+              "width": 1688,
+              "height": 932
+            }
+          ],
+          "videos": [],
+          "videoAdapt": "auto",
+          "bannerContentPosition": "center",
+          "autoplayInterval": 5,
+          "hasHoverScale": false,
+          "bannerContentType": "image",
+          "bannerPresentType": "fullscreen",
+          "showSearch": true,
+          "relatedJobPageId": "jobsList",
+          "type": "PrimeBanner",
+          "id": "5686846507",
+          "mainTitleSize": 60
+        },
+        "9462473116": {
+          "title": "文本模块",
+          "columnCount": 1,
+          "paddingTop": 30,
+          "paddingBottom": 10,
+          "bgColor": "",
+          "items": [
+            {
+              "content": "<p class=\"ql-align-center\"><span class=\"ql-size-32px\">福利待遇</span></p>"
+            }
+          ],
+          "type": "Rich",
+          "id": "9462473116"
+        },
+        "8228451129": {
+          "title": "单图模块",
+          "imagePresentType": "fullscreen",
+          "paddingTop": "20",
+          "paddingBottom": "20",
+          "bgColor": "",
+          "type": "Image",
+          "id": "8228451129",
+          "imageInfo": {
+            "url": "https://public-cdn.mokahr.com/xgimi/dfdec6cc-47c6-411e-bc18-3546d6008749.png",
+            "width": 2880,
+            "height": 1240
+          }
+        },
+        "7081368578": {
+          "title": "文本模块",
+          "columnCount": 1,
+          "paddingTop": 40,
+          "paddingBottom": "20",
+          "bgColor": "",
+          "items": [
+            {
+              "content": "<p class=\"ql-align-center\"><span class=\"ql-size-32px\">文化理念</span></p>"
+            }
+          ],
+          "type": "Rich",
+          "id": "7081368578"
+        }
+      },
+      "moduleIds": [
+        "5686846507",
+        "8862784583",
+        "2550843015",
+        "7081368578",
+        "3357496155",
+        "1343485666",
+        "7998938582",
+        "9462473116",
+        "8228451129",
+        "7355389599",
+        "2204026441",
+        "2010864346"
+      ],
+      "homePageId": "home",
+      "homeTitle": "首页",
+      "hideNav": false,
+      "navType": "float",
+      "bgColor": "#FFFFFF",
+      "btnColor": "#F4F4F5",
+      "btnBgColor": "#0C8CF6",
+      "jobListTitle": "职位列表",
+      "jobListHideNav": false,
+      "jobListNavType": "independent",
+      "jobListBgColor": "#F4F6FB",
+      "jobListBtnColor": "#F4F4F5",
+      "jobListBtnBgColor": "#0C8CF6",
+      "jobListCardRadius": 16,
+      "jobListButtonRadius": 300,
+      "eventListTitle": "活动列表",
+      "eventListHideNav": false,
+      "eventListNavType": "independent",
+      "eventListBgColor": "#F4F6FB",
+      "eventListBtnColor": "#F4F4F5",
+      "eventListBtnBgColor": "#0C8CF6",
+      "eventListButtonRadius": 300
+    },
+    "mobileSettings": "{\"moduleIds\":[\"0017656843\",\"2255469890\",\"0391027433\",\"2516764332\",\"1516198859\",\"0328211987\",\"3582921410\",\"8731214418\",\"8782445283\",\"3926133054\",\"4434345187\",\"0646290156\",\"9634643882\"],\"moduleEntries\":{\"1516198859\":{\"title\":\"单图模块\",\"imagePresentType\":\"fixed\",\"paddingTop\":\"24\",\"paddingBottom\":\"24\",\"type\":\"Image\",\"id\":\"1516198859\",\"imageInfo\":{\"url\":\"https://public-cdn.mokahr.com/xgimi/1b44cbc5-41c1-4d74-bc10-3ab131ab28f2.png\",\"width\":1086,\"height\":1233}},\"2255469890\":{\"mainTitleEnable\":true,\"subtitleWeight\":\"normal\",\"mainTitleColor\":\"#292C32\",\"mainTitleWeight\":\"normal\",\"type\":\"Title\",\"title\":\"热招职位\",\"mainTitleAlign\":\"center\",\"subtitleEnable\":false,\"subtitleColor\":\"#89909E\",\"paddingBottom\":20,\"bgColor\":\"\",\"mainTitle\":\"在招职位\",\"subtitleAlign\":\"center\",\"subtitle\":\"副标题\",\"titleGap\":0,\"mainTitleSize\":24,\"subtitleSize\":20,\"paddingTop\":30},\"2516764332\":{\"title\":\"文本模块\",\"content\":\"<p class=\\\"ql-align-center\\\"><span class=\\\"ql-size-28px\\\">文化理念</span></p>\",\"paddingTop\":\"24\",\"paddingBottom\":0,\"type\":\"Textarea\",\"id\":\"2516764332\"},\"3582921410\":{\"title\":\"单图模块\",\"imagePresentType\":\"fullscreen\",\"paddingTop\":0,\"paddingBottom\":0,\"type\":\"Image\",\"id\":\"3582921410\",\"imageInfo\":{\"url\":\"https://public-cdn.mokahr.com/xgimi/84529b31-1fa4-4580-8840-248489a861ca.jpeg\",\"width\":2200,\"height\":2508}},\"3926133054\":{\"title\":\"单图模块\",\"imagePresentType\":\"fixed\",\"paddingTop\":\"24\",\"paddingBottom\":\"24\",\"type\":\"Image\",\"id\":\"3926133054\",\"imageInfo\":{\"url\":\"https://public-cdn.mokahr.com/xgimi/7669a929-9c09-49f6-b782-bdf40017f325.png\",\"width\":941,\"height\":1529}},\"0391027433\":{\"showShading\":false,\"jobEnableFields\":[\"department\",\"location\"],\"relatedJobPageId\":\"jobList\",\"enableBrandIcon\":true,\"type\":\"JobList\",\"title\":\"职位列表\",\"moreTextColor\":\"#0068FF\",\"displayType\":\"zhineng\",\"paddingBottom\":\"24\",\"subTitle\":\"\",\"bgColor\":\"#FFFFFF\",\"hasBg\":false,\"paddingTop\":\"24\",\"row\":10,\"jobFilter\":{},\"items\":[],\"jobBgUrls\":{\"c322f332-1aaa-4cb3-9fe4-4be990c52bf4\":{\"maskColor\":\"#BBD2FF\",\"maskTransparency\":[\"100%\",\"0%\"],\"bgType\":\"color\",\"showShading\":false,\"enableTransparency\":false}},\"jobBgDefaultStyle\":\"\"},\"6500397382\":{\"type\":\"NearbyStoreBar\",\"title\":\"附近门店\"},\"0328211987\":{\"title\":\"文本模块\",\"content\":\"<p class=\\\"ql-align-center\\\"><span class=\\\"ql-size-24px\\\">工作地点</span></p>\",\"paddingTop\":10,\"paddingBottom\":10,\"type\":\"Textarea\",\"id\":\"0328211987\"},\"8731214418\":{\"title\":\"单图模块\",\"imagePresentType\":\"fullscreen\",\"paddingTop\":\"24\",\"paddingBottom\":5,\"type\":\"Image\",\"id\":\"8731214418\",\"imageInfo\":{\"url\":\"https://public-cdn.mokahr.com/xgimi/289df9b1-7b36-4d21-80a9-809e02ecb591.jpeg\",\"width\":2196,\"height\":2491}},\"0646290156\":{\"title\":\"轮播图模块\",\"mainTitle\":\"主标题\",\"mainTitleColor\":\"#FFFFFF\",\"mainTitleWeight\":\"normal\",\"mainTitleSize\":40,\"mainTitleEnable\":false,\"subtitle\":\"副标题\",\"subtitleColor\":\"#FFFFFF\",\"subtitleWeight\":\"normal\",\"subtitleSize\":20,\"subtitleEnable\":false,\"images\":[{\"url\":\"https://public-cdn.mokahr.com/xgimi/391bf4a2-c3c9-448c-b2df-d20a0dd8de88.png\",\"width\":2300,\"height\":1288},{\"url\":\"https://public-cdn.mokahr.com/xgimi/9ef3b089-b4a7-4c40-b66c-f3a173757107.png\",\"width\":2236,\"height\":1252}],\"videos\":[],\"aspectRatio\":\"wide\",\"displayType\":\"card\",\"boxShadow\":true,\"paddingTop\":0,\"paddingBottom\":30,\"bgColor\":\"\",\"bannerContentPosition\":\"center\",\"autoplayInterval\":3,\"videoAdapt\":\"auto\",\"type\":\"Banner\",\"id\":\"0646290156\"},\"9634643882\":{\"title\":\"单图模块\",\"imagePresentType\":\"fullscreen\",\"paddingTop\":0,\"paddingBottom\":0,\"type\":\"Image\",\"id\":\"9634643882\",\"imageInfo\":{\"url\":\"https://public-cdn.mokahr.com/xgimi/61bed70d-3fab-4504-8122-dd292ff1a132.png\",\"width\":1500,\"height\":2000}},\"4434345187\":{\"title\":\"文本模块\",\"content\":\"<p class=\\\"ql-align-center\\\"><span class=\\\"ql-size-22px\\\">经典产品</span></p>\",\"paddingTop\":20,\"paddingBottom\":25,\"type\":\"Textarea\",\"id\":\"4434345187\"},\"0017656843\":{\"title\":\"自定义模块\",\"presentType\":\"fullscreen\",\"paddingTop\":0,\"paddingBottom\":0,\"bgColor\":\"\",\"cols\":12,\"margin\":5,\"type\":\"GridContainer\",\"id\":\"0017656843\",\"items\":[{\"title\":\"单图模块\",\"z\":1,\"x\":0,\"y\":0,\"i\":\"2554197999\",\"w\":12,\"h\":16,\"type\":\"Image\",\"imagePresentType\":\"fullscreen\",\"paddingTop\":0,\"paddingBottom\":0,\"withinGrid\":true,\"imageInfo\":{\"url\":\"https://public-cdn.mokahr.com/xgimi/75f9142a-86e3-423e-9a5c-5367a9fe26d1.png\",\"width\":1084,\"height\":1451}},{\"title\":\"标题模块\",\"z\":10,\"x\":2,\"y\":5,\"i\":\"6366551387\",\"w\":8,\"h\":4,\"type\":\"Title\",\"mainTitle\":\"共赴光影未来\",\"mainTitleColor\":\"#FFFFFF\",\"mainTitleWeight\":\"bold\",\"mainTitleSize\":40,\"mainTitleAlign\":\"center\",\"mainTitleEnable\":true,\"subtitle\":\"\",\"subtitleColor\":\"#89909E\",\"subtitleWeight\":\"normal\",\"subtitleSize\":20,\"subtitleAlign\":\"center\",\"subtitleEnable\":false,\"paddingTop\":0,\"paddingBottom\":0,\"bgColor\":\"\",\"titleGap\":16,\"withinGrid\":true}]},\"8782445283\":{\"title\":\"文本模块\",\"content\":\"<p class=\\\"ql-align-center\\\"><span class=\\\"ql-size-24px\\\">福利待遇</span></p>\",\"paddingTop\":\"24\",\"paddingBottom\":0,\"type\":\"Textarea\",\"id\":\"8782445283\"}},\"nav\":{\"type\":\"Nav\",\"title\":\"导航栏模块\",\"hasBg\":false,\"navPresentType\":\"top\",\"searchPresentType\":\"float\",\"textColor\":\"#FFFFFF\",\"bgColor\":\"#0C8CF6\",\"secondaryBgColor\":null,\"tabBgColor\":\"#FFFFFF\",\"tabTextColor\":\"#292C32\",\"tabTextActiveColor\":\"#292C32\",\"menus\":[{\"type\":\"site\",\"title\":\"\",\"link\":\"\",\"openInNewTab\":false,\"hasLinkIcon\":true,\"siteId\":164588,\"siteType\":\"social\",\"siteName\":\"招聘首页\",\"siteVersion\":2,\"fakeId\":\"5260762990\"},{\"type\":\"site\",\"title\":\"\",\"link\":\"\",\"openInNewTab\":false,\"hasLinkIcon\":true,\"siteId\":164562,\"siteType\":\"camp\",\"siteName\":\"校园招聘\",\"siteVersion\":2,\"fakeId\":\"9570394134\"},{\"type\":\"site\",\"title\":\"\",\"link\":\"\",\"openInNewTab\":false,\"hasLinkIcon\":true,\"siteId\":166563,\"siteType\":\"social\",\"siteName\":\"社会招聘\",\"siteVersion\":2,\"fakeId\":\"6162495593\"},{\"type\":\"link\",\"title\":\"极米商城\",\"link\":\"https://shop.xgimi.com\",\"openInNewTab\":false,\"hasLinkIcon\":true}],\"tabs\":[{\"icon\":\"tab-icon-home\",\"title\":\"首页\",\"type\":\"path\",\"isBuiltin\":true,\"path\":\"/home\"},{\"icon\":\"tab-icon-job\",\"title\":\"职位\",\"type\":\"path\",\"isBuiltin\":true,\"path\":\"/jobs\"},{\"icon\":\"tab-icon-user\",\"title\":\"我的\",\"type\":\"path\",\"isBuiltin\":true,\"path\":\"/home/candidate\"}],\"secondaryTextColor\":\"#141933\",\"secondaryTextActiveColor\":\"#FFFFFF\",\"backgroundColor\":\"\",\"hasPortalLabel\":false,\"portalLabelBgColor\":\"#FFFFFF\",\"portalLabelTextColor\":\"#0068FF\",\"hasMenuIcon\":true,\"logoHeight\":24,\"secondaryLogoHeight\":24,\"logo\":{\"url\":\"https://public-cdn.mokahr.com/xgimi/876721c0-e6b3-4efa-9a49-5dacb8870cf4.png\",\"width\":5139,\"height\":1206},\"secondaryLogo\":{\"url\":\"https://public-cdn.mokahr.com/xgimi/8320f0ae-d739-4809-b58a-a38d1bd9ad99.png\",\"width\":5139,\"height\":1205},\"navTabFontSize\":14,\"space\":null,\"textActiveColor\":\"#FFFFFF\",\"navTabPosition\":\"row\",\"secondaryPortalLabelTextColor\":\"#0068FF\",\"hasSecondaryPortalLabel\":true,\"mainTitle\":\"在这里输入主标题\",\"secondaryPortalLabelBgColor\":\"#FFFFFF\"},\"footer\":{\"logoHeight\":\"24\",\"qrcodeDescColor\":\"#89909E\",\"showLogo\":true,\"qrcodeTextColor\":\"#FFFFFF\",\"companyName\":\"© 2021-2022 极米科技\",\"icpLicense\":\"京ICP备15060035号-3\",\"enableLink\":true,\"linkTitleColor\":\"#FFFFFF\",\"qrcodes\":[{\"description\":\"官方公众号：极米招聘\",\"url\":\"https://public-cdn.mokahr.com/xgimi/ed03d4b1-90d5-4c45-a9d2-875efa26a16c.jpeg\",\"width\":239,\"height\":239},{\"url\":\"https://public-cdn.mokahr.com/xgimi/222c9916-cd0f-40c5-ab42-96fe84df9048.jpeg\",\"width\":748,\"height\":748,\"description\":\"官方小红书：极米君的打工日记\"}],\"type\":\"Footer\",\"title\":\"页尾\",\"basicInfoPosition\":\"start\",\"textColor\":\"#FFFFFF\",\"linkModules\":[{\"title\":\"加入我们\",\"links\":[{\"url\":\"\",\"linkTitle\":\"校园招聘\"},{\"url\":\"\",\"linkTitle\":\"社会招聘\"},{\"linkTitle\":\"极米商城\",\"url\":\"https://shop.xgimi.com/\"}]}],\"layout\":\"vertical\",\"qrcodeTitle\":\"扫码关注\",\"enableQrcode\":true,\"bgColor\":\"#141933\",\"companyLink\":\"https://shop.xgimi.com/\",\"logo\":{\"url\":\"https://public-cdn.mokahr.com/xgimi/dc588806-3fb8-41df-823d-a22675011472.png\",\"width\":5139,\"height\":1206},\"paddingTop\":\"40\",\"linkTextColor\":\"#89909E\",\"psbFiling\":\"京公网安备 11010802024479号\"},\"filterPanel\":{\"filterNames\":{\"zhineng\":\"职能类型\",\"isCampusJob\":\"招聘类型\",\"project\":\"项目类型\",\"commitment\":\"职位性质\",\"campusSite\":\"校招面试站点\",\"location\":\"工作地点\",\"department\":\"所属部门\"},\"filterPresentType\":\"droplist\"},\"homePageId\":\"home\",\"homeTitle\":\"社会招聘\",\"hideNav\":false,\"navType\":\"float\",\"bgColor\":\"#FFFFFF\",\"btnColor\":\"#F4F4F5\",\"btnBgColor\":\"#0C8CF6\",\"showFooter\":true,\"jobListTitle\":\"职位列表\",\"jobListBgColor\":\"#FFFFFF\",\"jobListBtnColor\":\"#F4F4F5\",\"jobListBtnBgColor\":\"#0C8CF6\",\"jobListCardRadius\":16,\"jobListButtonRadius\":300,\"eventListTitle\":\"活动列表\",\"eventListHideNav\":false,\"eventListBgColor\":16,\"eventListBtnColor\":\"#F4F4F5\",\"eventListBtnBgColor\":\"#0C8CF6\",\"eventListButtonRadius\":300}",
+    "introShow": 0,
+    "showNearbyStores": 0,
+    "storeFilters": "{\"location\":true,\"zhineng\":false}",
+    "customTitle": "极米科技股份有限公司 - 社会招聘",
+    "customFavicon": "https://moka-public.oss-cn-beijing.aliyuncs.com/xgimi/e103b2aa0fea4e7987402eebe84c9ce3.jpg",
+    "availableLocales": "[\"zh-CN\"]",
+    "applyShowBonus": 0,
+    "siteStoreInterview": null,
+    "qaBotShow": 0,
+    "candidateBot": 0,
+    "jobIdTopList": [],
+    "commonSettings": "{\"loginMethod\":\"phone\"}",
+    "recruitmentSetting": {
+      "limitApplicant": false,
+      "allowRecommenderCode": true,
+      "allowAmbassadorCode": false
+    },
+    "websiteVersion": 2,
+    "templateId": "1215848409",
+    "recommendSiteId": 5464,
+    "locale": "zh-CN",
+    "jobsListSettings": {
+      "moduleEntries": {
+        "1809794526": {
+          "jobEnableFields": [
+            "title",
+            "location",
+            "publishedAt",
+            "department"
+          ],
+          "urgentTagBgColor": "#E72A32",
+          "enableBrandIcon": false,
+          "customFieldColor": "#FF922B",
+          "displayedFilters": [
+            {
+              "key": "location"
+            },
+            {
+              "key": "commitment"
+            },
+            {
+              "key": "department"
+            },
+            {
+              "key": "zhineng"
+            }
+          ],
+          "salaryTextColor": "#141933",
+          "enableApplyButton": true,
+          "urgentTagText": "急",
+          "socialTagBgColor": "#E2ECFF",
+          "type": "JobsList",
+          "title": "职位列表",
+          "enableTitlePrefixIcon": true,
+          "enableCustomField": false,
+          "primaryFilter": "",
+          "bgColor": "#F3F7FA",
+          "urgentTagTextColor": "#FAE5E6",
+          "filterPresentType": "leftward",
+          "enableRecentlyJob": true,
+          "socialTagTextColor": "#0068FF",
+          "listPresentType": "card",
+          "campusTagTextColor": "#845EF7",
+          "enableFullDescription": false,
+          "campusTagBgColor": "#F3F0FE",
+          "disableShare": false,
+          "filterLinkage": false,
+          "locationsGroupByProvince": false,
+          "descriptionTextAlign": "left",
+          "customFieldId": null,
+          "enableShowAllWorkLocations": false
+        }
+      },
+      "moduleIds": [
+        "1809794526"
+      ]
+    },
+    "eventsListSettings": {
+      "moduleIds": [
+        "1048749012"
+      ],
+      "moduleEntries": {
+        "1048749012": {
+          "type": "EventsList",
+          "title": "活动列表",
+          "displayedFilters": [
+            {
+              "key": "location"
+            },
+            {
+              "key": "eventForm"
+            },
+            {
+              "key": "eventType"
+            },
+            {
+              "key": "status"
+            }
+          ],
+          "eventsEnableFields": [
+            "title",
+            "eventForm",
+            "eventType",
+            "location"
+          ],
+          "pageBgColor": "",
+          "notOpenBgColor": "#F08C00",
+          "notOpenTextColor": "#FFF",
+          "openTagBgColor": "#40C050",
+          "openTagTextColor": "#FFF",
+          "endTagBgColor": "#FA5252",
+          "endTagTextColor": "#FFF"
+        }
+      }
+    },
+    "jobDetailSettings": {
+      "moduleEntries": {
+        "5887119948": {
+          "enableDescription": true,
+          "btnBgColor": "#0066FF",
+          "enableInfo": true,
+          "infoTitle": "职位信息",
+          "prefixIconColor": "#0066FF",
+          "enableVideoJD": false,
+          "btnTextColor": "#FFFFFF",
+          "headerPosition": "affix",
+          "salaryTextColor": "#141933",
+          "enableOrgLogo": true,
+          "videoJDTitle": "更多介绍",
+          "enableOrgInfo": true,
+          "pageBgColor": "#F4F6FB",
+          "type": "JobDetail",
+          "title": "职位详情",
+          "enableTitlePrefixIcon": true,
+          "headerEnableFields": [
+            "title",
+            "department",
+            "location",
+            "experience",
+            "publishedAt",
+            "commitment"
+          ],
+          "space": null,
+          "enableRecentlyJob": true,
+          "recentlyJobTitle": "最新职位",
+          "infoEnableFields": [
+            "title",
+            "commitment",
+            "zhineng",
+            "department",
+            "location",
+            "publishedAt"
+          ],
+          "orgInfoTitle": "公司信息",
+          "descriptionTitle": "职位描述",
+          "enableBrandInfo": false,
+          "moreIntroduceTagTextColor": "#141933",
+          "moreIntroduceTagBgColor": "#fff",
+          "buttonRadius": 300,
+          "applyToDeliveryPage": false,
+          "brandBgImg": {
+            "url": "https://public-cdn.mokahr.com/default_brand_bg_for_pc.png",
+            "width": 1834,
+            "height": 1140
+          },
+          "cardRadius": 16,
+          "disableShare": false,
+          "descriptionTextAlign": "left",
+          "enableShowAllWorkLocations": false,
+          "deliveryPageEnableFields": [
+            "title",
+            "salary",
+            "department",
+            "location",
+            "experience",
+            "publishedAt",
+            "commitment"
+          ],
+          "pageBgType": "color"
+        },
+        "5526951066": {
+          "title": "Banner模块",
+          "mainTitle": "主标题",
+          "mainTitleColor": "#FFFFFF",
+          "mainTitleWeight": "normal",
+          "mainTitleEnable": true,
+          "subtitle": "副标题",
+          "subtitleColor": "#FFFFFF",
+          "subtitleWeight": "normal",
+          "subtitleEnable": true,
+          "template": "fullscreen",
+          "paddingTop": "0",
+          "paddingBottom": "0",
+          "bgColor": "",
+          "images": [
+            {
+              "url": "https://static-ats.mokahr.com/recruitment-web-client/images/default-banner-img.png",
+              "width": 1440,
+              "height": 800
+            }
+          ],
+          "videos": [],
+          "videoAdapt": "auto",
+          "bannerContentPosition": "center",
+          "autoplayInterval": 5,
+          "hasHoverScale": false,
+          "bannerContentType": "image",
+          "bannerPresentType": "fullscreen",
+          "showSearch": true,
+          "relatedJobPageId": "jobsList",
+          "type": "PrimeBanner",
+          "id": "5526951066"
+        }
+      },
+      "moduleIds": [
+        "5887119948",
+        "5526951066"
+      ]
+    },
+    "globalConfig": {},
+    "pages": [],
+    "recommendationRequiredFields": {
+      "phone": {
+        "require": false,
+        "notNull": false
+      },
+      "employeeId": {
+        "require": false,
+        "notNull": false
+      },
+      "departmentId": {
+        "require": true,
+        "notNull": false
+      }
+    },
+    "settings": {
+      "campusSite": {
+        "enabled": false
+      },
+      "recommendAuthBeforeWatch": {
+        "enabled": true
+      },
+      "campusFirstChoice": {
+        "enabled": true
+      },
+      "applyPrivacyStatement": {
+        "isPre": false,
+        "campus": false,
+        "social": false,
+        "recommendation": false,
+        "version": 0
+      },
+      "ambassadorCodeRequiredForApply": false,
+      "divideRecommendation": {
+        "enabled": false,
+        "mappingTo": 1
+      },
+      "allowModifySelfUserinfo": {
+        "name": true,
+        "email": true,
+        "phone": true
+      },
+      "wulaiBotSwitch": false,
+      "hiddenRecommendPosterFooter": false,
+      "enableMorePoster": true,
+      "enableJobCard": true,
+      "disabledUploadFileTypes": [],
+      "WLBOT_ATTR_KEY": {}
+    }
+  },
+  "jobStats": {
+    "orgId": "xgimi",
+    "total": 74
+  },
+  "aesIv": "de7c21ed8d6f50fe",
+  "siteId": "166563",
+  "mode": "social",
+  "pageTitle": "社会招聘",
+  "jobs": [
+    {
+      "orgId": "xgimi",
+      "id": "7ec970b3-661c-4ce6-9429-9f77f87618e1",
+      "title": "销售工程师（商用显示-教育行业）",
+      "status": "open",
+      "createdAt": "2026-12-08T06:41:12.000Z",
+      "updatedAt": "2026-12-21T07:23:49.000Z",
+      "pointTo": null,
+      "sourceId": null,
+      "closedAt": null,
+      "recommendationBonus": 0,
+      "openedAt": "2026-12-07T16:00:00.000Z",
+      "publishedAt": "2026-12-21T07:23:50.000Z",
+      "category2Id": null,
+      "prior": 1,
+      "hireMode": 1,
+      "mjCode": "MJ002826",
+      "attributeId": 2277,
+      "deptId": 3776445,
+      "locations": [
+        {
+          "id": 471281,
+          "country": "中国",
+          "cityId": 310000,
+          "address": ""
+        },
+        {
+          "id": 473186,
+          "country": "中国",
+          "cityId": 110000,
+          "address": ""
+        },
+        {
+          "id": 477180,
+          "country": "中国",
+          "cityId": 330100,
+          "address": ""
+        },
+        {
+          "id": 471282,
+          "country": "中国",
+          "cityId": 320100,
+          "address": ""
+        }
+      ],
+      "location": {
+        "id": 471281,
+        "country": "中国",
+        "cityId": 310000,
+        "address": ""
+      },
+      "recommendRewardBaseRule": null,
+      "recommendRewardAttachRule": null,
+      "customFields": {},
+      "campusSites": [],
+      "zhineng": {
+        "id": 18316,
+        "name": "营销与销售类"
+      },
+      "showIsCampus": false,
+      "showCampusSites": false
+    },
+    {
+      "orgId": "xgimi",
+      "id": "13b52741-bd2d-4448-a5cc-f73d51a5bd5b",
+      "title": "成像光学工程师-投影仪",
+      "status": "open",
+      "createdAt": "2025-06-11T06:46:21.000Z",
+      "updatedAt": "2026-12-11T03:37:07.000Z",
+      "pointTo": null,
+      "sourceId": null,
+      "closedAt": "2026-08-24T08:45:57.000Z",
+      "recommendationBonus": 0,
+      "openedAt": "2026-11-29T16:00:00.000Z",
+      "publishedAt": "2026-12-11T01:13:53.000Z",
+      "category2Id": null,
+      "prior": 1,
+      "hireMode": 1,
+      "mjCode": "MJ002474",
+      "attributeId": 2277,
+      "deptId": 3466850,
+      "locations": [
+        {
+          "id": 401872,
+          "country": "中国",
+          "cityId": 510100,
+          "address": "成都高新区天府软件园A区A4座"
+        }
+      ],
+      "location": {
+        "id": 401872,
+        "country": "中国",
+        "cityId": 510100,
+        "address": "成都高新区天府软件园A区A4座"
+      },
+      "recommendRewardBaseRule": null,
+      "recommendRewardAttachRule": null,
+      "customFields": {},
+      "campusSites": [],
+      "zhineng": {
+        "id": 18310,
+        "name": "研发类"
+      },
+      "showIsCampus": false,
+      "showCampusSites": false
+    },
+    {
+      "orgId": "xgimi",
+      "id": "41561f6a-939c-4be6-b9e7-7492449060b2",
+      "title": "高级软件开发工程师",
+      "status": "pause",
+      "createdAt": "2026-07-15T02:19:22.000Z",
+      "updatedAt": "2026-12-03T13:18:49.000Z",
+      "pointTo": null,
+      "sourceId": null,
+      "closedAt": null,
+      "recommendationBonus": 0,
+      "openedAt": "2026-10-20T16:00:00.000Z",
+      "publishedAt": "2026-11-12T03:50:05.000Z",
+      "category2Id": null,
+      "prior": 1,
+      "hireMode": 1,
+      "mjCode": "MJ002753",
+      "attributeId": 2277,
+      "deptId": 3466850,
+      "locations": [
+        {
+          "id": 401872,
+          "country": "中国",
+          "cityId": 510100,
+          "address": "成都高新区天府软件园A区A4座"
+        }
+      ],
+      "location": {
+        "id": 401872,
+        "country": "中国",
+        "cityId": 510100,
+        "address": "成都高新区天府软件园A区A4座"
+      },
+      "recommendRewardBaseRule": null,
+      "recommendRewardAttachRule": null,
+      "customFields": {},
+      "campusSites": [],
+      "zhineng": {
+        "id": 18310,
+        "name": "研发类"
+      },
+      "showIsCampus": false,
+      "showCampusSites": false
+    }
+  ],
+  "jobsGroupedByLocation": []
+}
